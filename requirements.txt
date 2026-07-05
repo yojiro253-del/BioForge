@@ -1,0 +1,3 @@
+# Optional: only needed to read PDF papers directly.
+# Text papers and literature-search need no dependencies.
+PyMuPDF>=1.24.0

@@ -1,0 +1,24 @@
+Title: Surface display of dispersin B on Escherichia coli reduces
+Staphylococcus aureus biofilm formation on coated materials
+
+Abstract:
+We engineered Escherichia coli K-12 MG1655 to display dispersin B (encoded by
+dspB) on its outer membrane using the pelB secretion signal under control of the
+lac promoter (Plac). Coated surfaces were prepared by layer-by-layer deposition
+of the engineered cells. Antimicrobial activity against Staphylococcus aureus
+was measured by a zone-of-inhibition assay, and biofilm reduction was quantified
+by crystal violet staining.
+
+Methods:
+Cells were transformed by electroporation with a plasmid carrying dspB. Protein
+expression was confirmed by fluorescence microscopy. Biofilm mass was measured
+using the crystal violet assay after 24 hours. A growth curve was recorded to
+normalize cell counts.
+
+Results:
+Surfaces coated with dspB-displaying E. coli reduced S. aureus biofilm mass by
+roughly 70 percent compared to uncoated controls.
+
+Conclusion:
+Engineered surface display of dispersin B is a promising, design-only strategy
+for reducing bacterial biofilm formation on materials.
